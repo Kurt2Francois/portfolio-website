@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurt Frances Ebrada - Gallery</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about" class="nav-link">About</a>
+                <a href="/journal" class="nav-link">Journal</a>
+                <a href="/certificates" class="nav-link">Certificates</a>
+                <a href="/gallery" class="nav-link active">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Content -->
+    <section class="page-section">
+        <div class="content-container">
+            <h1 class="section-title">Gallery</h1>
+            
+            <div class="gallery-section">
+                <h2 class="gallery-date-header">Novermeber 12, 2025 (Day 1)</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo1.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo1.jpg') }}" alt="Photo 1">
+                        <div class="gallery-date">Davao International Airport</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo2.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo2.jpg') }}" alt="Photo 2">
+                        <div class="gallery-date">UP Cebu InIt</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo3.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo3.jpg') }}" alt="Photo 3">
+                        <div class="gallery-date">St. Basilica Church</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo4.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo4.jpg') }}" alt="Photo 4">
+                        <div class="gallery-date">UP Cebu InIt</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo5.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo5.jpg') }}" alt="Photo 5">
+                        <div class="gallery-date"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-section">
+                <h2 class="gallery-date-header">November 13, 2025 (Day 2)</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo6.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo6.jpg') }}" alt="Photo 6">
+                        <div class="gallery-date">Rivan IT Cebu</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo7.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo7.jpg') }}" alt="Photo 7">
+                        <div class="gallery-date">Rivan IT Cebu</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo8.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo8.jpg') }}" alt="Photo 8">
+                        <div class="gallery-date">Dynata Philippines INC.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-section">
+                <h2 class="gallery-date-header">November 14, 2025 (Day 3)</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo9.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo9.jpg') }}" alt="Photo 9">
+                        <div class="gallery-date">Bai Hotel</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo10.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo10.jpg') }}" alt="Photo 10">
+                        <div class="gallery-date">Mata Technologies, INC.</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo11.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo11.jpg') }}" alt="Photo 11">
+                        <div class="gallery-date">Mata Technologies, INC.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-section">
+                <h2 class="gallery-date-header">November 15, 2025 (Day 4)</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo12.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo12.jpg') }}" alt="Photo 12">
+                        <div class="gallery-date">Bai Hotel</div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo13.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo13.jpg') }}" alt="Photo 13">
+                        <div class="gallery-date"></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo14.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo14.jpg') }}" alt="Photo 14">
+                        <div class="gallery-date"></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('{{ url_for('static', filename='images/gallery/photo15.jpg') }}')">
+                        <img src="{{ url_for('static', filename='images/gallery/photo15.jpg') }}" alt="Photo 15">
+                        <div class="gallery-date"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged view">
+    </div>
+
+    <!-- Background Watermark -->
+    <div class="watermark">SEI</div>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/lightbox.js') }}"></script>
+</body>
+</html>

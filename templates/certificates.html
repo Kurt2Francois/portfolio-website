@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurt Frances Ebrada - Certificates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about" class="nav-link">About</a>
+                <a href="/journal" class="nav-link">Journal</a>
+                <a href="/certificates" class="nav-link active">Certificates</a>
+                <a href="/gallery" class="nav-link">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Certificates Content -->
+    <section class="page-section">
+        <div class="content-container">
+            <h1 class="section-title">Certificates</h1>
+            <div class="certificates-grid">
+                
+                <!-- Certificate 1 -->
+                <div class="certificate-card" onclick="openLightbox('{{ url_for('static', filename='images/certificates/cert1.jpg') }}')">
+                    <img src="{{ url_for('static', filename='images/certificates/cert1.jpg') }}" alt="Certificate 1">
+                    <div class="card-content">
+                        <h3>Web Development Certificate</h3>
+                        <p>Completed: December 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card" onclick="openLightbox('{{ url_for('static', filename='images/certificates/cert2.jpg') }}')">
+                    <img src="{{ url_for('static', filename='images/certificates/cert2.jpg') }}" alt="Certificate 2">
+                    <div class="card-content">
+                        <h3>Python Programming</h3>
+                        <p>Completed: November 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged view" onclick="event.stopPropagation()">
+    </div>
+
+    <!-- Background Watermark -->
+    <div class="watermark">SEI</div>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/lightbox.js') }}"></script>
+</body>
+</html>

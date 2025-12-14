@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurt Frances Ebrada - About</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about" class="nav-link active">About</a>
+                <a href="/journal" class="nav-link">Journal</a>
+                <a href="/certificates" class="nav-link">Certificates</a>
+                <a href="/gallery" class="nav-link">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Content -->
+    <section class="page-section about-section">
+        <div class="about-content">
+            <div class="profile-image-small">
+                <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Kurt Frances Ebrada">
+            </div>
+            <h1 class="section-title">About me</h1>
+            <p class="about-text">
+                I am Kurt Frances Ebrada, currently enrolled in Holy Cross of Davao College as a BSIT-3<sup>rd</sup> Year student in 
+                Bachelor of Science in Information Technology (BSIT). I have a fascination with software and digital 
+                technology. I enjoy learning how programs work and how systems are built and improved. This interest 
+                motivates my studies, and through gaming and exploring different software, I continue to develop my 
+                problem-solving skills and better understand complex digital systems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Background Watermark -->
+    <div class="watermark">SEI</div>
+</body>
+</html>
